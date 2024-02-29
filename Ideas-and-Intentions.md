@@ -21,11 +21,11 @@ demo index.html refurbish
 - js brackets check
 - replace demo url http://jindo.dev.naver.com/collie
 with one of:
-https://multimedia-audioguide.locandy.com/
-https://web.dev/
-https://github.com/locandy/qrcodejs/blob/7f107911ac45758da83795133e6fd0fbda56b2e5/qrcode.js#L515
-https://en.wikipedia.org/wiki/QR_code
-https://www.w3.org/WAI/standards-guidelines/
+  - https://multimedia-audioguide.locandy.com/
+  - https://web.dev/
+  - https://github.com/locandy/qrcodejs/blob/7f107911ac45758da83795133e6fd0fbda56b2e5/qrcode.js#L515
+  - https://en.wikipedia.org/wiki/QR_code
+  - https://www.w3.org/WAI/standards-guidelines/
 
 
 image embed w/ module-quantic option
