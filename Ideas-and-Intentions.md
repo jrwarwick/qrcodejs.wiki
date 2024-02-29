@@ -27,7 +27,19 @@ with one of:
   - https://en.wikipedia.org/wiki/QR_code
   - https://www.w3.org/WAI/standards-guidelines/
 
+a couple of issues talked about limits length and/or overflow fixes. check to see if they are the same and include.
+
+UTF-8 support PRs in there too. Check to see if really a problem and/or already included first.
 
 image embed w/ module-quantic option
         (i.e., take whole modules out at a time to make room for the image)
 
+specifiable alt tag, per https://github.com/davidshimjs/qrcodejs/pull/258 but see comment about preserving scan me via defaults
+
+maybe same for title https://github.com/davidshimjs/qrcodejs/pull/32
+
+a couple of android detection regex fixes, consolidate and test if possible
+https://github.com/davidshimjs/qrcodejs/pull/256
+https://github.com/davidshimjs/qrcodejs/pull/170
+
+i saw somewhere something about tag and release in github being necessary for CDN auto packaging. yet this may not be desired by upstream. discuss.
